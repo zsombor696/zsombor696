@@ -10,5 +10,5 @@ Currently building practical web applications with **FastAPI**, **SQL**, and **A
 * **Tools:** Git, GitHub, VS Code
 
 **Contact**
-* *GitHub: https://github.com/zsombor696/zsombor696*
+* *GitHub: https://github.com/zsombor696*
 * *Email: juhasz.zsombor12@gmail.com*
