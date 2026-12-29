@@ -1,6 +1,6 @@
 **Hi, I'm Zsombor 👋**
 
-21-year-old aspiring **Full-Stack / Backend Developer** from Hungary.  
+21-year-old aspiring/junior Full-Stack Developer from Hungary.  
 Currently building practical web applications with **FastAPI**, **SQL**, and **Angular** — focused on learning by building real, working projects.
 
 **Tech Stack**
